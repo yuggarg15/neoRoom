@@ -1,6 +1,6 @@
-#  SyncSpace
+#  neoRoom
 
-**SyncSpace** is a cross-platform chat/client system with support for desktop (Electron), Android, and more coming soon!
+**neoRoom** is a cross-platform chat/client system with support for desktop (Electron), Android, and more coming soon!
 
 ---
 
@@ -80,7 +80,7 @@ androidApp/
 
 ##  Feedback
 
-Feel free to submit issues or suggestions to help improve SyncSpace.  
+Feel free to submit issues or suggestions to help improve neoRoom.  
 Pull requests welcome!
 
 ---
